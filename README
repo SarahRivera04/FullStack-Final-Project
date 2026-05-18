@@ -28,3 +28,11 @@ proyecto.
 - MySQL
 - JWT (JSON Web Tokens)
 - bcrypt
+
+## How to Run
+1. Clone the repository in vs code 
+2. Install dependencies (npm install)
+3. Add you .env file
+4. Run the project (in terminal)
+    - cd backend
+    - node src/server.js
