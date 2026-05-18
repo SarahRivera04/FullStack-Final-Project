@@ -31,8 +31,11 @@ proyecto.
 
 ## How to Run
 1. Clone the repository in vs code 
-2. Install dependencies (npm install)
+2. Install dependencies (in terminal)
+    - npm install 
 3. Add you .env file
-4. Run the project (in terminal)
+4. Run the server (in terminal)
     - cd backend
     - node src/server.js
+5. Run live server
+
