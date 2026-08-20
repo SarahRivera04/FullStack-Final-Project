@@ -1,11 +1,9 @@
 Sarah A. Rivera Ruiz
-Proyecto Final: API REST de Gestion de Tareas 
-COMP2052.WEB DEV SERVER SIDE (BACK-END)
+Proyecto Final: 
+COMP2053. DESARROLLO WEB INTEGRADOR (FULL_STACK)
 
 ## Objetivo
-Desarrollar una API REST que permita a los usuarios gestionar tareas (to-do list), aplicando conceptos
-fundamentales de desarrollo back-end: rutas, base de datos, autenticación, validación y estructura de
-proyecto.
+
 
 ## Funcionalidades
 - Registro e inicio de sesion de usuarios 
