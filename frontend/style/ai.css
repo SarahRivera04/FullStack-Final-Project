@@ -1,0 +1,24 @@
+#chat-container{
+    height: 500px;
+    width: 500px;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    border-radius: 16px;
+    background: #cccccc96;
+    padding: 10px;
+}
+
+.user-message{
+    text-align: right;
+    margin: 10px;
+}
+
+.ai-message{
+    text-align: left;
+    margin: 10px;
+}
+
+input {
+    width: 75%;
+    height: 50%
+}

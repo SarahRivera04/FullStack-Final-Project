@@ -7,6 +7,7 @@ const cors = require("cors");
 const authRoutes = require("./routes/auth-routes");
 const taskRoutes = require("./routes/task-routes");
 const errMiddle = require("./middlewares/err-middleware");
+const aiRoutes = require("./routes/ai-routes");
 
 //INITIALIZE APP
 const app = express();
@@ -28,6 +29,7 @@ app.get("/api/health", (req, res) => {
 //ROUTES
 app.use("/api/auth", authRoutes);
 app.use("/api/tasks", taskRoutes);
+app.use("/api/ai", aiRoutes);
 
 //GLOBAL ERROR HANDLER
 app.use(errMiddle);
