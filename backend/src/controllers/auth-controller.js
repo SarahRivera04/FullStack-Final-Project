@@ -13,7 +13,7 @@ const isEmailValid = (email) => {
 
 //USER REGISTRATION - POST /api/auth/register
 exports.register = (req, res) => {
-    const { email, password } = req.body;
+    const { first_name, last_name, username, email, password } = req.body;
 
     if (!email || !password) {
         return res.status(400).json({
@@ -28,7 +28,7 @@ exports.register = (req, res) => {
         });
     }
 
-    authService.register(email, password, (err, result) => {
+    authService.register(first_name, last_name, username, email, password, (err, result) => {
         if (err) {
             return res.status(err.status || 500).json({
                 message: err.message || "Server error"
